@@ -4,37 +4,7 @@ A custom [output style](https://code.claude.com/docs/en/output-styles) for Claud
 
 It keeps Claude Code's built-in software engineering instructions (`keep-coding-instructions: true`), so it changes how Claude talks, not how it codes.
 
-## Install
-
-User level, available in every project:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/michael-denyer/signal-output-style/main/signal.md -o ~/.claude/output-styles/signal.md
-```
-
-Project level, checked in alongside the code:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/michael-denyer/signal-output-style/main/signal.md -o .claude/output-styles/signal.md
-```
-
-Create the directory first if it does not exist (`mkdir -p ~/.claude/output-styles`).
-
-## Activate
-
-In the terminal, run `/config` and pick **Signal** under **Output style**. Claude Code writes the choice to `.claude/settings.local.json`.
-
-Anywhere else, including the desktop app, set the field yourself in a settings file:
-
-```json
-{
-  "outputStyle": "Signal"
-}
-```
-
-The output style is part of the system prompt, which Claude Code reads once at session start. Run `/clear` or start a new session for the change to take effect.
-
-The standalone `/output-style` command was removed in Claude Code v2.1.91. Use `/config` or the setting above.
+The style file is [`signal.md`](../signal.md). To use it, follow [Install](../README.md#install) and [Activate](../README.md#activate) in the README; the name to pick is **Signal**.
 
 ## What it enforces
 
@@ -60,4 +30,4 @@ The parts most worth tuning for your own work are the examples of performance in
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](../LICENSE).
