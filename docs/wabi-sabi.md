@@ -34,7 +34,7 @@ The Wikipedia article lists the characteristics of the aesthetic as asymmetry, r
 
 The file is one page of Markdown with no build step. Edit `wabi-sabi.md` and reload the session.
 
-The before-and-after examples under `## Roughness`, `## Unfinished` and `## Visible repair` come from software work. Replace them with examples from your own field. The limits on bold and on the length of a reply to a small question are the strictest rules in the file, so loosen those first if replies come out too bare.
+The examples under `## Roughness`, `## Unfinished` and `## Visible repair` come from software work. Replace them with examples from your own field. The limits on bold and on the length of a reply to a small question are the strictest rules in the file, so loosen those first if replies come out too bare.
 
 ## Licence
 
